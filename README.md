@@ -17,6 +17,9 @@
 
 <h1 align="center">Anchor:23</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Marca de salón de ultra lujo con acceso limitado y experiencia coherente en cada detalle.
 </p>
